@@ -1,0 +1,29 @@
+Explain about test pyramid and shift testing ?
+Test Pyramid
+The Test Pyramid is a strategy that shows how different types of tests should be structured in a project.
+Structure
+1. Unit Tests
+Test individual components or functions
+Written by developers
+Fast and cheap to run
+Example: Testing a login function that validates username/password
+2. Integration Tests 
+Test interaction between modules
+Ensures components work together
+Example: Checking if login page connects correctly with database
+3. UI / End-to-End Tests (Top – Least)
+Test full application flow
+Simulate real user behavior
+Slow and expensive
+Example: Testing complete login process from UI to dashboard
+
+Shift Testing (Shift Left Testing)
+Shift Testing means moving testing activities earlier in the development process instead of waiting until the end.
+Shift Left Testing follows a proactive approach where testing activities are integrated into the early stages of the Software Development Life Cycle (SDLC) to detect and fix defects quickly.
+Requirement Analysis: Testers participate in requirement discussions to identify unclear or missing requirements early. This helps prevent defects before development begins.
+Test Planning: The testing strategy, tools, timelines, and resources are planned before development starts. Proper planning improves testing efficiency and coverage.
+Early Test Case Design: Test cases and testing scenarios are prepared during the design and development phases. This ensures better validation of requirements and functionality.
+Continuous Development Testing: Developers perform unit and integration testing while writing the code. It helps detect and fix issues quickly during development.
+Test Automation: Automated tests are integrated into CI/CD pipelines for continuous testing. This reduces manual effort and speeds up software delivery.
+Continuous Feedback: Teams continuously review test results and improve software quality throughout development. Continuous feedback helps maintain application reliability.
+
